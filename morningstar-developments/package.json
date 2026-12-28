@@ -137,7 +137,7 @@
     "postcss-js": "^4.0.1",
     "postcss-load-config": "^4.0.2",
     "postcss-nested": "^6.2.0",
-    "postcss-selector-parser": "^6.1.2",
+    "postcss-selector-parser": "^6.1.6",
     "postcss-value-parser": "^4.2.0",
     "property-information": "^6.5.0",
     "queue-microtask": "^1.2.3",
